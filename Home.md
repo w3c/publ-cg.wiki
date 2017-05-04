@@ -2,7 +2,7 @@
 
 ## Meetings
 
-Our first teleconference is on Thursday, May 4 at 1600 UTC. Details [here](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html) 
+Our first teleconference was on Thursday, May 4 at 1600 UTC. Details [here](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html) 
 
 We use IRC during meetings. 
 
