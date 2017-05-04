@@ -21,18 +21,26 @@ The community group has lots of different areas to focus on, so we're thinking a
 ### Accessibility
 
 - Rachel Comerford
+- Matt Garrish
+- Avneesh Singh
+- George Kerscher
 
 ### Education
 
 - Rachel Comerford
 - Tim Lockridge
+- Matt Garrish
+- Avneesh Singh
+- George Kerscher
 
 ### Rendering
 
 - Dave Cramer
+- Matt Garrish
 
 ### Testing and Validation
 
 - Dave Cramer
+- Matt Garrish
 
 ### ISO Certification
