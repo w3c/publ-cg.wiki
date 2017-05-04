@@ -14,6 +14,6 @@
 
 ### Testing and Validation
 
--Dave Cramer
+- Dave Cramer
 
 ### ISO Certification
