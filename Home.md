@@ -24,6 +24,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Matt Garrish
 - Avneesh Singh
 - George Kerscher
+- Bill Kasdorf
 
 ### Education
 
@@ -32,6 +33,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Matt Garrish
 - Avneesh Singh
 - George Kerscher
+- Bill Kasdorf
 
 ### Rendering
 
