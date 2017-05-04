@@ -6,7 +6,11 @@
 
 ### Accessibility
 
+- Rachel Comerford
+
 ### Education
+
+- Rachel Comerford
 
 ### Rendering
 
