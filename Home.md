@@ -25,6 +25,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 ### Education
 
 - Rachel Comerford
+- Tim Lockridge
 
 ### Rendering
 
