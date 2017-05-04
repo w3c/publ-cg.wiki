@@ -6,7 +6,6 @@ Our first teleconference is on Thursday, May 4 at 1600 UTC. Details [here](https
 
 We use IRC during meetings. 
 
-| First Header  | Second Header |
 | ------------- | ------------- |
 |host| irc.w3.org|
 |port| 6665 or 6667|
