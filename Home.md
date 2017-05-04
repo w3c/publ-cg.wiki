@@ -4,15 +4,14 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ## Meetings
 
-### Next Meeting
+### Next Meeting, Date and time to be determined
 
 - TK
 
 ### Previous Meetings
 
-- Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) (currently in draft form)
+1.  Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) (currently in draft form)
 
-Our first teleconference was on Thursday, May 4 at 1600 UTC. Details [here]
 
 We use IRC during meetings. 
 
