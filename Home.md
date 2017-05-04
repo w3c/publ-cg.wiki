@@ -10,7 +10,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Previous Meetings
 
-- Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) currently in draft form
+- Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) (currently in draft form)
 
 Our first teleconference was on Thursday, May 4 at 1600 UTC. Details [here]
 
@@ -53,6 +53,8 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Matt Garrish
 
 ### Testing and Validation
+
+Including EPUBCheck
 
 - Dave Cramer
 - Matt Garrish
