@@ -12,8 +12,13 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 1.  Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) (currently in draft form)
 
+### IRC
 
-We use IRC during meetings. 
+We use IRC during meetings to take minutes and manage the queue of people wishing to speak. 
+
+[General information about IRC](https://www.w3.org/Project/IRC/)
+
+#### IRC Server Information
 
 |  |   |
 | ------------- | ------------- |
@@ -21,7 +26,6 @@ We use IRC during meetings.
 |port| 6665 or 6667|
 |channel|#epub3cg|
 
-[General information about IRC](https://www.w3.org/Project/IRC/)
 
 ## Sign up for task forces 
 
