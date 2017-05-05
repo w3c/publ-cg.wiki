@@ -43,7 +43,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - George Kerscher
 - Bill Kasdorf
 
-### Education
+### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
 - Rachel Comerford
 - Tim Lockridge
