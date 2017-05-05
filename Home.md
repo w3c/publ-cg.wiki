@@ -42,6 +42,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Avneesh Singh
 - George Kerscher
 - Bill Kasdorf
+- Romain Deltour
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
@@ -64,5 +65,6 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Dave Cramer
 - Matt Garrish
 - Tobias Fischer
+- Romain Deltour
 
 ### ISO Certification
