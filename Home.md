@@ -50,11 +50,13 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Avneesh Singh
 - George Kerscher
 - Bill Kasdorf
+- Greg Davis
 
 ### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
 - Dave Cramer (Lead)
 - Matt Garrish
+- Greg Davis
 
 ### [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
 
