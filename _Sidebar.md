@@ -1,4 +1,4 @@
  - Task forces
    - EPUB 3.1 Maintenance
    - Accessibility
-   - EPUB for Education
+   - [EPUB for Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
