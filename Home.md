@@ -51,7 +51,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - George Kerscher
 - Bill Kasdorf
 
-### Rendering
+### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
 - Dave Cramer (Lead)
 - Matt Garrish
