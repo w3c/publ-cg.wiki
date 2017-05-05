@@ -6,9 +6,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Meeting
 
-[Doodle Poll to determine next meeting day and time](https://doodle.com/poll/y9kwvidqg99whskw)
-
-- TK
+- [Doodle Poll to determine next meeting day and time](https://doodle.com/poll/y9kwvidqg99whskw)
 
 ### Previous Meetings
 
