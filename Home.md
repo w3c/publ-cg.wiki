@@ -31,7 +31,7 @@ We use IRC during meetings to take minutes and manage the queue of people wishin
 
 The community group has lots of different areas to focus on, so we're thinking about organizing task forces around the various topics. Please sign up for the task forces that interest you!
 
-### EPUB 3.1 Maintenance
+### [EPUB 3.1 Maintenance](https://github.com/w3c/pub-cg/wiki/EPUB-3.1-Maintenance)
 
 ### [Accessibility](https://github.com/w3c/pub-cg/wiki/Accessibility)
 
