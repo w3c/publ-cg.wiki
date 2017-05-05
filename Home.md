@@ -56,7 +56,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Dave Cramer (Lead)
 - Matt Garrish
 
-### Testing and Validation
+### [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
 
 Including [EpubCheck](https://github.com/IDPF/epubcheck)
 
