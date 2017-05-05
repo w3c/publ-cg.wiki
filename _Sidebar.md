@@ -3,3 +3,4 @@
    - [Accessibility](https://github.com/w3c/pub-cg/wiki/Accessibility)
    - [EPUB for Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
    - [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
+   - [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
