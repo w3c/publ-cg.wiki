@@ -35,7 +35,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 
 ### EPUB 3.1 Maintenance
 
-### Accessibility
+### [Accessibility](https://github.com/w3c/pub-cg/wiki/Accessibility)
 
 - Rachel Comerford
 - Matt Garrish
