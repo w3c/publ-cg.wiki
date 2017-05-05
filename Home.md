@@ -59,7 +59,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 
 ### Testing and Validation
 
-Including EpubCheck
+Including [EpubCheck](https://github.com/IDPF/epubcheck)
 
 - Dave Cramer
 - Matt Garrish
