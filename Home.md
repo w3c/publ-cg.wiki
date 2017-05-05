@@ -65,4 +65,4 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Tobias Fischer
 - Romain Deltour
 
-### ISO Certification
+### [ISO Certification](https://github.com/w3c/pub-cg/wiki/ISO-Certification)
