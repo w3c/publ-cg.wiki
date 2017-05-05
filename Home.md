@@ -59,9 +59,10 @@ The community group has lots of different areas to focus on, so we're thinking a
 
 ### Testing and Validation
 
-Including EPUBCheck
+Including EpubCheck
 
 - Dave Cramer
 - Matt Garrish
+- Tobias Fischer
 
 ### ISO Certification
