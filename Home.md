@@ -12,7 +12,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Previous Meetings
 
-1.  Thursday, May 4, 2017. [announcement](https://lists.w3.org/Archives/Public/public-epub3/2017May/0000.html), [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html) (currently in draft form)
+1.  Thursday, May 4, 2017. [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html)
 
 ### IRC
 
