@@ -5,3 +5,5 @@
    - [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
    - [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
    - [ISO Certification](https://github.com/w3c/pub-cg/wiki/ISO-Certification)
+ - Existing EPUB specifications and their fate
+   - [EPUB CFI](https://github.com/w3c/pub-cg/wiki/EPUB-Specifications)
