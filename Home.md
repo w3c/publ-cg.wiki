@@ -42,6 +42,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Bill Kasdorf
 - Romain Deltour
 - Noelia Ruiz Martínez
+- Tzviya Siegman
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
