@@ -43,6 +43,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Romain Deltour
 - Noelia Ruiz Martínez
 - Tzviya Siegman
+- Naomi Kennedy
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
@@ -59,6 +60,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Dave Cramer (Lead)
 - Matt Garrish
 - Greg Davis
+- Naomi Kennedy
 
 ### [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
 
@@ -68,5 +70,6 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Matt Garrish
 - Tobias Fischer
 - Romain Deltour
+- Naomi Kennedy
 
 ### [ISO Certification](https://github.com/w3c/pub-cg/wiki/ISO-Certification)
