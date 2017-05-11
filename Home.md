@@ -54,6 +54,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - George Kerscher
 - Bill Kasdorf
 - Greg Davis
+- N. Erhan Üzümcü
 
 ### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
@@ -61,6 +62,7 @@ The community group has lots of different areas to focus on, so we're thinking a
 - Matt Garrish
 - Greg Davis
 - Naomi Kennedy
+- N. Erhan Üzümcü
 
 ### [Testing and Validation](https://github.com/w3c/pub-cg/wiki/Testing-and-Validation)
 
