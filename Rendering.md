@@ -20,6 +20,7 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - control over background color for where image doesn't fit?
   - just set image height to 100vh?
   - idea of page float necessary for text to continue normally before/after image; otherwise there could be huge gaps before image
+  - would there be text on top of such an image? what happens if such text overflows?
 
 ## Mathematics
 
