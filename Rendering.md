@@ -12,6 +12,13 @@ Even the technical design of such a feature is not obvious. We're asking images 
 
 Implementation would be challenging, as well. EPUB reading systems typically display author content inside a div or frame, with unknown styling applied both outside and inside the frame. 
 
+### Use cases
+
+1. Full-page image, extends to the edge of the screen on all four sides.
+  - what happens when the image doesn't exactly fit the screen? Aspect ratio must be preserved (always?)
+  - controls for both vertical and horizontal alignment?
+  - control over background color for where image doesn't fit?
+
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
