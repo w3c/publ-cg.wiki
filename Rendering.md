@@ -12,7 +12,9 @@ Even the technical design of such a feature is not obvious. We're asking images 
 
 Implementation would be challenging, as well. EPUB reading systems typically display author content inside a div or frame, with unknown styling applied both outside and inside the frame. 
 
-.
+## Mathematics
+
+(placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
 
 
 
