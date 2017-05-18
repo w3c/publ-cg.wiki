@@ -12,17 +12,6 @@ Even the technical design of such a feature is not obvious. We're asking images 
 
 Implementation would be challenging, as well. EPUB reading systems typically display author content inside a div or frame, with unknown styling applied both outside and inside the frame. 
 
-### Use cases
-
-1. Full-page image, extends to the edge of the screen on all four sides.
-  - what happens when the image doesn't exactly fit the screen? Aspect ratio must be preserved (always?)
-  - controls for both vertical and horizontal alignment?
-  - control over background color for where image doesn't fit?
-  - just set image height to 100vh?
-  - idea of page float necessary for text to continue normally before/after image; otherwise there could be huge gaps before image
-  - what happens if epub is set to flow-scrolled-continuous (either by opf or user choice)
-  - would there be text on top of such an image? what happens if such text overflows?
-
 ```html
 <div class="image full-page" -epub-bleed="all">
   <img src="images/foo.jpg" alt="A great image! Tremendous!"/>
@@ -37,10 +26,26 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 
 ```
 
+```html
+-epub-bleed ( block-start | block-end | inline-start | inline-end | all )
+```
+
+### Use cases
+
+1. Full-page image, extends to the edge of the screen on all four sides.
+  - what happens when the image doesn't exactly fit the screen? Aspect ratio must be preserved (always?)
+  - controls for both vertical and horizontal alignment?
+  - control over background color for where image doesn't fit?
+  - just set image height to 100vh?
+  - idea of page float necessary for text to continue normally before/after image; otherwise there could be huge gaps before image
+  - what happens if epub is set to flow-scrolled-continuous (either by opf or user choice)
+  - would there be text on top of such an image? what happens if such text overflows?
+
+
+
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
-
 
 
 
