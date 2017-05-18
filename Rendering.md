@@ -29,6 +29,14 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 </div>
 ```
 
+```css
+.full-page {
+  float: top;
+  height: 100vh;
+}
+
+```
+
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
