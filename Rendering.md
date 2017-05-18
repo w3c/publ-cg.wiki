@@ -13,20 +13,21 @@ Even the technical design of such a feature is not obvious. We're asking images 
 Implementation would be challenging, as well. EPUB reading systems typically display author content inside a div or frame, with unknown styling applied both outside and inside the frame. 
 
 ```html
-<div class="image full-page" -epub-bleed="all">
+<div class="image full-page">
   <img src="images/foo.jpg" alt="A great image! Tremendous!"/>
 </div>
 ```
 
 ```css
 .full-page {
-  float: top;
+  float: block-start;
   height: 100vh;
+  -epub-bleed: all;
 }
 
 ```
 
-```html
+```css
 -epub-bleed ( block-start | block-end | inline-start | inline-end | all )
 ```
 
