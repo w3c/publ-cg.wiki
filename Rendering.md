@@ -18,6 +18,8 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - what happens when the image doesn't exactly fit the screen? Aspect ratio must be preserved (always?)
   - controls for both vertical and horizontal alignment?
   - control over background color for where image doesn't fit?
+  - just set image height to 100vh?
+  - idea of page float necessary for text to continue normally before/after image; otherwise there could be huge gaps before image
 
 ## Mathematics
 
