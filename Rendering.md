@@ -8,9 +8,9 @@ A few use cases could be supported simply by mixing FXL and reflowable content i
 
 Designing such a feature is quite complicated, because we're asking that our content display in space that's historically been reserved to the reading system. Would bleeding images obscure reading system controls? 
 
-Are we asking that the image be displayed relative to the top-level [browsing context](https://html.spec.whatwg.org/#windows)? 
 
-Even the technical design of such a feature is not obvious. We're asking images to be positioned at the top or bottom of a page, which is defined in the (unimplemented) [CSS Page Floats](https://drafts.csswg.org/css-page-floats/) spec. This seems like a good starting point, although the spec currently doesn't support floating to page corners (top+left). But the "bleed" aspect isn't necessarily a good fit for CSS, given that this isn't an issue for the larger web platform. In some ways it's like a processing instruction, but those don't seem to have survived the transition from SGML to HTML. Custom attribute, perhaps? It's reminiscent of the ```display-mode`` member of the [Web Application Manifest](https://www.w3.org/TR/appmanifest/#dfn-display-mode) spec, but we need much more granular control.  
+
+Even the technical design of such a feature is not obvious. We're asking images to be positioned at the top or bottom of a page, which is defined in the (unimplemented) [CSS Page Floats](https://drafts.csswg.org/css-page-floats/) spec. This seems like a good starting point, although the spec currently doesn't support floating to page corners (top+left). But the "bleed" aspect isn't necessarily a good fit for CSS, given that this isn't an issue for the larger web platform. In some ways it's like a processing instruction, but those don't seem to have survived the transition from SGML to HTML. Custom attribute, perhaps? It's reminiscent of the ```display-mode`` member of the [Web Application Manifest](https://www.w3.org/TR/appmanifest/#dfn-display-mode) spec, but we need much more granular control. Are we actually asking that the image be displayed relative to the top-level [browsing context](https://html.spec.whatwg.org/#windows)? 
 
 Implementation would be challenging, as well. EPUB reading systems typically display author content inside a div or frame, with unknown styling applied both outside and inside the frame. 
 
@@ -49,5 +49,4 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
-
 
