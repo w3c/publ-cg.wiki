@@ -33,6 +33,8 @@ The community group has lots of different areas to focus on, so we're thinking a
 
 ### [EPUB 3.1 Maintenance](https://github.com/w3c/pub-cg/wiki/EPUB-3.1-Maintenance)
 
+To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epub-revision/issues
+
 ### [Accessibility](https://github.com/w3c/pub-cg/wiki/Accessibility)
 
 - Rachel Comerford
