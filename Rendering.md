@@ -23,6 +23,12 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - what happens if epub is set to flow-scrolled-continuous (either by opf or user choice)
   - would there be text on top of such an image? what happens if such text overflows?
 
+```html
+<div class="image full-page">
+  <img src="images/foo.jpg" alt="A great image! Tremendous!"/>
+</div>
+```
+
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
