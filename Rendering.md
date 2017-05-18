@@ -24,7 +24,7 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - would there be text on top of such an image? what happens if such text overflows?
 
 ```html
-<div class="image full-page">
+<div class="image full-page" -epub-bleed="all">
   <img src="images/foo.jpg" alt="A great image! Tremendous!"/>
 </div>
 ```
