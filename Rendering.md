@@ -43,6 +43,7 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - idea of page float necessary for text to continue normally before/after image; otherwise there could be huge gaps before image
   - what happens if epub is set to flow-scrolled-continuous (either by opf or user choice)
   - would there be text on top of such an image? what happens if such text overflows?
+  - clarity is needed between the use of 'screen' and the webview.  Typically these match on mobile devices, but would not in a desktop reading system that is windowed (but could go to a 'full screen' mode)
 
 
 
