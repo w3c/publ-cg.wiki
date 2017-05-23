@@ -45,9 +45,14 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
   - would there be text on top of such an image? what happens if such text overflows?
   - clarity is needed between the use of 'screen' and the webview.  Typically these match on mobile devices, but would not in a desktop reading system that is windowed (but could go to a 'full screen' mode)
 
+## Footnotes
 
+ - epub standard protocol for footnotes/endnotes [with return anchor link], which allow for a11y and styling across the footnote text. ibooks completely breaks this but even Readium doesn’t really offer a comprehensive solution.
+
+## Marginalia
+
+- include marginalia [notes] as part of the EPUB3 standard for reading systems to implement
 
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
-
