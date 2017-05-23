@@ -75,5 +75,10 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Tobias Fischer
 - Romain Deltour
 - Naomi Kennedy
+- Tzviya Siegman
+- Ric Wright (possibly)
+
+See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
 ### [ISO Certification](https://github.com/w3c/pub-cg/wiki/ISO-Certification)
+
