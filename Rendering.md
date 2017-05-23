@@ -47,7 +47,7 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 
 ## Footnotes
 
- - epub standard protocol for footnotes/endnotes [with return anchor link], which allow for a11y and styling across the footnote text. ibooks completely breaks this but even Readium doesn’t really offer a comprehensive solution.
+> epub standard protocol for footnotes/endnotes [with return anchor link], which allow for a11y and styling across the footnote text. ibooks completely breaks this but even Readium doesn’t really offer a comprehensive solution.
 
 ## Marginalia
 
