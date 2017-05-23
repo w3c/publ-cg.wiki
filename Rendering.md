@@ -51,7 +51,11 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 
 ## Marginalia
 
-- include marginalia [notes] as part of the EPUB3 standard for reading systems to implement
+> Include marginalia [notes] as part of the EPUB3 standard for reading systems to implement
+
+### References
+
+- https://discourse.wicg.io/t/how-should-sidenotes-inside-inline-content-be-handled/1673/4
 
 ## Mathematics
 
