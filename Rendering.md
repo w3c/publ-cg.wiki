@@ -49,6 +49,9 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 
 > epub standard protocol for footnotes/endnotes [with return anchor link], which allow for a11y and styling across the footnote text. ibooks completely breaks this but even Readium doesn’t really offer a comprehensive solution.
 
+### References
+ - [CSS spec](https://drafts.csswg.org/css-gcpm/#footnotes) implemented by Prince and AntennaHouse but not browsers
+
 ## Marginalia
 
 > Include marginalia [notes] as part of the EPUB3 standard for reading systems to implement
