@@ -77,6 +77,7 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Naomi Kennedy
 - Tzviya Siegman
 - Ric Wright (possibly)
+- Garth Conboy
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
