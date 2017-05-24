@@ -78,6 +78,7 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Tzviya Siegman
 - Ric Wright (possibly)
 - Garth Conboy
+- Vincent Gros
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
