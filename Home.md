@@ -79,6 +79,8 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Ric Wright (possibly)
 - Garth Conboy
 - Vincent Gros
+- Mateus Teixeira
+- Evan Yamanishi
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
