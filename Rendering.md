@@ -63,3 +63,5 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 ## Mathematics
 
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
+
+## Reading System Overrides
