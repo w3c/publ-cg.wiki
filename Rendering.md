@@ -65,5 +65,16 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
 
 ## Reading System Overrides
+
+The same content looks different in different reading systems. Styles created by the author are often overridden. Users need control over the styling of their own books. How do we make the ecosystem more interoperable and more predictable?
+
+ - suggested UA stylesheet?
+ - metadata to request that RS not override ebook styles?
+ - place restrictions on author styles?:
+    - no author styles for html and body elements?
+    - no !important in author CSS?
+    - best practices for units (a common problem is for margins in ems causing massive problems on small screens)
+
+### References
  - [Old issue about a possible standard UA stylesheet](https://github.com/w3c/publ-epub-revision/issues/672)
  - [Old issue about reader preferences](https://github.com/w3c/publ-epub-revision/issues/671)
