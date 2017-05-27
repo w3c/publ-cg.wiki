@@ -74,6 +74,7 @@ The same content looks different in different reading systems. Styles created by
     - no author styles for html and body elements?
     - no !important in author CSS?
     - best practices for units (a common problem is for margins in ems causing massive problems on small screens)
+ - help for reader preferences from COGA personalization efforts in W3C?
 
 ### References
  - [Old issue about a possible standard UA stylesheet](https://github.com/w3c/publ-epub-revision/issues/672)
