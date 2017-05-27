@@ -65,3 +65,5 @@ Implementation would be challenging, as well. EPUB reading systems typically dis
 (placeholder for interoperable, accessible solution. The pressure is on, Benetech! 😀)
 
 ## Reading System Overrides
+ - [Old issue about a possible standard UA stylesheet](https://github.com/w3c/publ-epub-revision/issues/672)
+ - [Old issue about reader preferences](https://github.com/w3c/publ-epub-revision/issues/671)
