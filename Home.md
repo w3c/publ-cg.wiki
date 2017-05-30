@@ -81,6 +81,7 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Vincent Gros
 - Mateus Teixeira
 - Evan Yamanishi
+- Laurent Le Meur
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
