@@ -6,7 +6,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Meeting
 
-- Thursday, June 1, 2017 at 16:00UTC. Agenda TK.
+- Thursday, June 1, 2017 at 16:00UTC. [Call-in information and agenda](https://lists.w3.org/Archives/Public/public-epub3/2017May/0022.html)
 
 ### Previous Meetings
 
@@ -86,4 +86,3 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
 ### [ISO Certification](https://github.com/w3c/pub-cg/wiki/ISO-Certification)
-
