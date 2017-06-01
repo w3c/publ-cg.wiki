@@ -6,11 +6,12 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Meeting
 
-- Thursday, June 1, 2017 at 16:00UTC. [Call-in information and agenda](https://lists.w3.org/Archives/Public/public-epub3/2017May/0022.html)
+- Thursday, June 29, 2017 at 16:00UTC. Call-in information and agenda to come.
 
 ### Previous Meetings
 
 1.  Thursday, May 4, 2017. [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html)
+2.  Thursday, June 1, 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-01-June-2017)
 
 ### IRC
 
