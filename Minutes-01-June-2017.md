@@ -4,7 +4,7 @@
 
 See also the [Agenda](https://lists.w3.org/Archives/Public/public-epub3/2017May/0022.html) and the [IRC Log](undefined)
 ## Attendees
-**Present:** Dave Cramer, George Kerscher, Avneesh Singh, Wolfgang Schindler, Rachel Comerford, Rick Johnson, Mira Bossowska, teytag, Romain Deltour, Mike Baker, Matt Garrish, Luc Audrain, Laurent Le Meur, Charles LaPierre, Andrew Gribben, Garth Conroy, Naomi Kennedy, Julian Calderazi, Jean Kaplansky, Laura Brady, jrissler
+**Present:** Dave Cramer, George Kerscher, Avneesh Singh, Wolfgang Schindler, Rachel Comerford, Rick Johnson, Mira Bossowska, teytag, Romain Deltour, Mike Baker, Matt Garrish, Luc Audrain, Laurent Le Meur, Charles LaPierre, Andrew Gribben, Garth Conroy, Naomi Kennedy, Julian Calderazi, Jean Kaplansky, Laura Brady, jrissler, Ruth Tait
 
 **Regrets:** 
 
