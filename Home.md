@@ -50,6 +50,8 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Bernhard Heinser
 - Laura Brady
 - Luc Audrain
+- Kevin Callahan
+
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
 - Rachel Comerford (Lead)
