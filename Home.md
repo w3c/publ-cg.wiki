@@ -40,7 +40,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 
 - Rachel Comerford
 - Matt Garrish
-- Avneesh Singh
+- Avneesh Singh  (Lead)
 - George Kerscher
 - Bill Kasdorf
 - Romain Deltour
@@ -50,7 +50,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
-- Rachel Comerford
+- Rachel Comerford (Lead)
 - Tim Lockridge
 - Matt Garrish
 - Avneesh Singh
@@ -58,6 +58,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Bill Kasdorf
 - Greg Davis
 - N. Erhan Üzümcü
+- Kevin Callahan
 
 ### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
