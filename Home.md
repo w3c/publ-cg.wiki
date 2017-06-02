@@ -51,6 +51,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Laura Brady
 - Luc Audrain
 - Kevin Callahan
+- Mike Baker
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
@@ -63,6 +64,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Greg Davis
 - N. Erhan Üzümcü
 - Kevin Callahan
+- Mike Baker
 
 ### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
