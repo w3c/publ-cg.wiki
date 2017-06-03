@@ -53,6 +53,8 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Kevin Callahan
 - Mike Baker
 - Jean Kaplansky
+- Vincent Wartelle
+- Lloyd Rasmussen
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
