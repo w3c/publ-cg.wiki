@@ -56,6 +56,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Vincent Wartelle
 - Lloyd Rasmussen
 - Makoto Murata
+- Gregorio Pellegrino
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
