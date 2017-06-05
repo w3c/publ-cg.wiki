@@ -57,6 +57,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Lloyd Rasmussen
 - Makoto Murata
 - Gregorio Pellegrino
+- Jose Fernando Tavares
 
 ### [Education](https://github.com/w3c/pub-cg/wiki/EPUB-for-Education)
 
@@ -71,6 +72,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Kevin Callahan
 - Mike Baker
 - Jean Kaplansky
+- Jose Fernando Tavares
 
 ### [Rendering](https://github.com/w3c/pub-cg/wiki/Rendering)
 
@@ -96,6 +98,7 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Mateus Teixeira
 - Evan Yamanishi
 - Laurent Le Meur
+- Jose Fernando Tavares
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
