@@ -4,9 +4,13 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ## Meetings
 
-### Next Meeting
+### Next Full Community Group Meeting
 
-- Thursday, June 29, 2017 at 16:00UTC. Call-in information and agenda to come.
+- Thursday, June 29, 2017 at 16:00 UTC. Call-in information and agenda to come.
+
+### Other upcoming meetings
+
+ - EPUBCheck Task Force, Thursday, June 8 at 18:00 UTC. Call-in information and agenda to come.
 
 ### Previous Meetings
 
