@@ -184,16 +184,16 @@ See also the [Agenda](https://lists.w3.org/Archives/Public/public-epub3/2017May/
 
 ### [3. accessibility - we want to work on a new version of document and need a driver](id:section3)
 
-**Avneesh:** immediate priority is updating the specification, including techniques
+**Avneesh:** immediate priority is updating the specification, including techniques. The other thing is ISO standardization.
 
 
-**Avneesh:** we are working with accessibility metadata from ONIX; wrapped up media overlays and (???) and would like to focus on those
+**Avneesh:** We need to update techniques, we are working on it right now, then some clarifications are required in specifications. We are also  working on synchronizing accessibility metadata of schema.org with ONIX. We also wrapped up media overlays and multiple renditions in  accessibility specs 1.0 due to short time and would like to focus on them.
 
 
-**Avneesh:** the business group needs to make a decision about ISO, Makato would like to bring this to ISO in June
+**Avneesh:** An immediate priority is that the business group needs to make a decision about ISO, Makoto would like to bring this to ISO meeting on June 19.
 
 
-**Jean Kaplansky:** "we should really do this integration of the accessibility specification in epub" - but we need to know if a publisher is integrating the metadata into their content
+**Jean Kaplansky:** "we should really do this integration of the accessibility specification in epub" - but we need to know if a publisher is integrating the metadata into their content. Are people using EPUB accessibility specification.
 
 
 
@@ -231,7 +231,7 @@ See also the [Agenda](https://lists.w3.org/Archives/Public/public-epub3/2017May/
 **Mike Baker:** we're applying accessibility changes at the moment, we know not all reading systems support it but we also have a WCAG 2.0 AA requirement
 
 
-**Avneesh Singh:** epubtest.org is largely aligned with the 1.0 standard
+**Avneesh Singh:** Some specifics, regarding reading systems, epubtest.org is largely aligned with the 1.0 A11y standard. We have tests for various features, tests for essential accessibility, test for magnification, for Media Overlays. There are reading systems that are scoring high on different set of features. And to facilitate adoption of the standard, DAISY Consortium is working on an infrastructure. We are developing accessibility checking tool, and international network of certifying agencies, right now it has started with 2 DAISY members Benetech and RNIB.
 
 
 > *Dave Cramer*: Julian:  Just type q-
