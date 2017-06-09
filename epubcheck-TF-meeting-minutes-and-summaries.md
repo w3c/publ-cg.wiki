@@ -15,6 +15,7 @@
 ## Cleaning up each [test](https://github.com/IDPF/epubcheck/tree/master/src/test/resources)
 * The goal is to ensure that each test file tests only one thing 
 * Tzviya will assign each member of the TF 10 files to review and clean after suite cleanup is complete
+* Romain will provide basic instructions about what to do once basic site cleanup is complete
 * Timeline: mid-July
  
 
