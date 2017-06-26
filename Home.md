@@ -10,7 +10,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Other upcoming meetings
 
--TK
+- not at this time
 
 ### Previous Meetings
 
