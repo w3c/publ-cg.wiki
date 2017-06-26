@@ -6,11 +6,11 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Full Community Group Meeting
 
-- Thursday, June 29, 2017 at 16:00 UTC. Call-in information and agenda to come.
+- Thursday, June 29, 2017 at 16:00 UTC. [Agenda and Call-in information](https://lists.w3.org/Archives/Public/public-epub3/2017Jun/0039.html).
 
 ### Other upcoming meetings
 
- - EPUBCheck Task Force, Thursday, June 8 at 18:00 UTC. Call-in information and agenda to come.
+-TK
 
 ### Previous Meetings
 
