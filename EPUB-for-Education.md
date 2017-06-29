@@ -2,6 +2,7 @@
 
 ## Team
 Coordinator: Rachel Comerford
+
 Members:
 * Jean Kaplansky
 * Mira Bossowska
