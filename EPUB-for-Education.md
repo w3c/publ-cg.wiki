@@ -3,11 +3,11 @@
 ## Team
 Coordinator: Rachel Comerford
 Members:
-Jean Kaplansky
-Mira Bossowska
-Mike Baker
-Andrew Gribben
-Rick Johnson
+* Jean Kaplansky
+* Mira Bossowska
+* Mike Baker
+* Andrew Gribben
+* Rick Johnson
 
 ## Specs
 - Old spec: http://www.idpf.org/epub/profiles/edu/spec/
