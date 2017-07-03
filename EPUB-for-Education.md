@@ -8,7 +8,16 @@ Members:
 * Mira Bossowska
 * Mike Baker
 * Andrew Gribben
-* Rick Johnson
+* Rick Johnson 
+* Jose Fernando Tavares
+* Tim Lockridge
+* Matt Garrish
+* Avneesh Singh
+* George Kerscher
+* Bill Kasdorf
+* Greg Davis
+* N. Erhan Üzümcü
+* Kevin Callahan
 
 ## Specs
 - Old spec: http://www.idpf.org/epub/profiles/edu/spec/
