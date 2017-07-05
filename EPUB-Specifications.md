@@ -11,7 +11,7 @@ What needs to happen to all the various EPUB specifications?
  - [EPUB Scriptable Components](http://www.idpf.org/epub/sc/api/) and [Packaging and Integration](http://www.idpf.org/epub/sc/pkg/)
 
  - [EPUB Dictionaries and Glossaries 1.0](http://www.idpf.org/epub/dict/)
-   - have there been implementations of this?
+   - have there been implementations of this? -> only a data sample, but no application ;)
 
  - [EPUB Indexes](http://www.idpf.org/epub/idx/)
 
