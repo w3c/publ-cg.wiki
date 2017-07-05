@@ -6,7 +6,8 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Full Community Group Meeting
 
-- Thursday, June 29, 2017 at 16:00 UTC. [Agenda and Call-in information](https://lists.w3.org/Archives/Public/public-epub3/2017Jun/0039.html).
+- Thursday, July 27, 2017 at 16:00 UTC. Agenda and Call-in information to come.
+
 
 ### Other upcoming meetings
 
@@ -16,6 +17,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 1.  Thursday, May 4, 2017. [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html)
 2.  Thursday, June 1, 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-01-June-2017)
+3.  Thursday, June 29 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-29-June-2017)
 
 ### IRC
 
