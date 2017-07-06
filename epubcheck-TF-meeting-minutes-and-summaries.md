@@ -6,8 +6,8 @@
 ## Documenting 3.0.1 to 3.1
 * Matt Garrish created a list of changes from [EPUB 3.0.1 to 3.1](https://docs.google.com/document/d/1kgoxSEhF_iTyixj6XaZIc0cgruBNNQknaif4fyXqKto/edit)
 * Naomi Kennedy volunteered to log issues related to Packages - will complete by end of June
-## epubcheck 4.0.1 Maintenance release
-* The group agreed to release epubcheck 4.0.1, a maintenance release with no updates for EPUB 3.1
+## epubcheck 4.0.2 Maintenance release
+* The group agreed to release epubcheck 4.0.2, a maintenance release with no updates for EPUB 3.1
 * Marketing materials MUST include statements that explain that update including 3.1 is coming, ideally with a date 
 ## Site and Test Suite cleanup
 * Romain offered overview of needs cleanup [needs](https://github.com/IDPF/epubcheck/wiki/TestSuiteCleanup)
