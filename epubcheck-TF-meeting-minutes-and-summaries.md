@@ -1,3 +1,6 @@
+#2017-07-06
+[Minutes](https://www.w3.org/2017/07/06-epubcheck-minutes.html)
+
 # 2017-06-08 
 [Minutes](https://www.w3.org/2017/06/08-epubcheck-minutes.html)
 ## Documenting 3.0.1 to 3.1
