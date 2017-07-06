@@ -9,7 +9,7 @@
 ## Site and Test Suite cleanup
 * Romain offered overview of needs cleanup [needs](https://github.com/IDPF/epubcheck/wiki/TestSuiteCleanup)
 * Tzviya will propose naming convention
-* Brady and Garth will recommend organizational structure
+* Brady and Garth will recommend organizational [structure] (https://github.com/IDPF/epubcheck/wiki/TestSuiteCleanup#define-a-naming-convention) 
 * Dave will provide minimal EPUB test file
 * Timeline: End of June
 ## Cleaning up each [test](https://github.com/IDPF/epubcheck/tree/master/src/test/resources)
