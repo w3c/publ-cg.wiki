@@ -6,7 +6,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Full Community Group Meeting
 
-- Thursday, July 27, 2017 at 16:00 UTC CANCELLED. Rescheduled to Thursday, August 10, 2017 at 1600 UTC. Agenda and Call-in information to come.
+- Thursday, August 31, 2017 at 1600 UTC, if we can get a working conference line. Agenda and Call-in information to come.
 
 ### Other upcoming meetings
 
