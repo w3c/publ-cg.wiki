@@ -9,7 +9,8 @@
 ## Maintenance Release 4.1
 * There are about 15 open issues that must be addressed by one person and reviewed by another before maintenance release. Contact Tzviya to volunteer (timeline: July/Aug 2017)
 * Juli volunteered to help Iris with Marketing around 4.1 rel (timeline: end of July)
-
+# 2017-08-31
+[Minutes](https://www.w3.org/2017/08/31-epubcheck-minutes.html)
 # 2017-06-08 
 [Minutes](https://www.w3.org/2017/06/08-epubcheck-minutes.html)
 ## Documenting 3.0.1 to 3.1
