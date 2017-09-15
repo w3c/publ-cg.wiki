@@ -4,7 +4,7 @@
 
 See also the [Agenda](https://lists.w3.org/Archives/Public/public-epub3/2017Jun/0039.html) and the [IRC Log](undefined)
 ## Attendees
-**Present:** Garth Conboy, Tzviya Siegman, Dave Cramer, Wolfgang Schindler, Tobias, Bill Kasdorf, Matt Garrish, Peter Krautzberger, Toshiaki Koike, Iris Febres, Brady Duga, Rachel Comerford, Dan Sanicola, Laurent Le Meur, Jean Kaplansky, Julian Calderazi
+**Present:** Garth Conboy, Tzviya Siegman, Dave Cramer, Wolfgang Schindler, Tobias Fischer, Bill Kasdorf, Matt Garrish, Peter Krautzberger, Toshiaki Koike, Iris Febres, Brady Duga, Rachel Comerford, Dan Sanicola, Laurent Le Meur, Jean Kaplansky, Julian Calderazi
 
 **Regrets:** Bernard Heiser, Luc Audrain, Mira Bossowska, Laura Brady, Romain Deltour
 
