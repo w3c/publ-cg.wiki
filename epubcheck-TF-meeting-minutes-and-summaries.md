@@ -3,6 +3,7 @@
 ## Why is no one doing their homework?
 * There is some confusion about what needs to be done
 * Tobias will submit sample PR shortly to demo how to clean up a test file
+* Testers should select the tests that interest them and submit PRs
 # 2017-07-06
 [Minutes](https://www.w3.org/2017/07/06-epubcheck-minutes.html)
 ## Updates on action items from last meeting
