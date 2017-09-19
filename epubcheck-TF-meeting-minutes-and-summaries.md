@@ -1,5 +1,5 @@
 # 2017-08-31
-https://www.w3.org/2017/08/31-epubcheck-minutes.html
+[Minutes](https://www.w3.org/2017/08/31-epubcheck-minutes.html)
 ## Why is no one doing their homework?
 * There is some confusion about what needs to be done
 * Tobias will submit sample PR shortly to demo how to clean up a test file
