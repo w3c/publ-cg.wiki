@@ -2,10 +2,13 @@
 
 ## Testing
 
+*t.b.d.*
+
 ## Validation
 
-## epubcheck TF
-### [Meeting minutes](https://github.com/w3c/publ-cg/wiki/epubcheck-TF-meeting-minutes-and-summaries)
+*t.b.d.*
 
+## EpubCheck
 
-[Work plan for EPUBCheck](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
+* [Meeting minutes](https://github.com/w3c/publ-cg/wiki/epubcheck-TF-meeting-minutes-and-summaries)
+* [Work plan for EpubCheck](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
