@@ -7,6 +7,7 @@
 * Maintenance release is almost ready. Romain and Tobias are finalizing details by mid-November.
 * Day-to-day support for epubcheck issue triage is needed
 * Outstanding issues for EPUB 3.1 support
+
 ** Cleaning test suite - old approach was not working. Require some people with java knowledge. People who know EPUB can work on the EPUBs for now.
 ** Complete [Diff Document](https://github.com/IDPF/epubcheck/projects/1) to identify scope of 3.1 support.
 ** Create 3.1 tests 
