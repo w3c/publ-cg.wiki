@@ -1,3 +1,16 @@
+# 2017-09-28
+[Minutes](https://www.w3.org/2017/09/28-epubcheck-minutes.html )
+## We will make the old Google group read-only and invite all members to join the CG
+## Updates to GitHub Repo
+* Tobias edited the [Work Plan](https://github.com/IDPF/epubcheck/wiki/WorkPlan) to make it more readable for non-technical people 
+## Milestones and Next Steps
+* Maintenance release is almost ready. Romain and Tobias are finalizing details by mid-November.
+* Day-to-day support for epubcheck issue triage is needed
+* Outstanding issues for EPUB 3.1 support
+** Cleaning test suite - old approach was not working. Require some people with java knowledge. People who know EPUB can work on the EPUBs for now.
+** Complete [Diff Document])(https://github.com/IDPF/epubcheck/projects/1) to identify scope of 3.1 support.
+** Create 3.1 tests 
+  
 # 2017-08-31
 [Minutes](https://www.w3.org/2017/08/31-epubcheck-minutes.html)
 ## Why is no one doing their homework?
