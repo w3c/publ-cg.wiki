@@ -1,8 +1,14 @@
 # 2017-09-28
 [Minutes](https://www.w3.org/2017/09/28-epubcheck-minutes.html )
+
 ## We will make the old Google group read-only and invite all members to join the CG
+* We now have a new Mailing List at public-epubcheck@w3.org
+  * Sign up by sending an email with subject "subscribe" or manage your subscription at [this page](https://lists.w3.org/Archives/Public/public-epubcheck/).
+* Old google group will be closed soon.
+
 ## Updates to GitHub Repo
-* Tobias edited the [Work Plan](https://github.com/IDPF/epubcheck/wiki/WorkPlan) to make it more readable for non-technical people 
+* Tobias edited the [Work Plan](https://github.com/IDPF/epubcheck/wiki/WorkPlan) to make it more readable for non-technical people
+
 ## Milestones and Next Steps
 * Maintenance release is almost ready. Romain and Tobias are finalizing details by mid-November.
 * Day-to-day support for epubcheck issue triage is needed
