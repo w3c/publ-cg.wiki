@@ -105,6 +105,7 @@ Including [EpubCheck](https://github.com/IDPF/epubcheck)
 - Evan Yamanishi
 - Laurent Le Meur
 - Jose Fernando Tavares
+- Wolfgang Schindler
 
 See [Roadmap](https://github.com/IDPF/epubcheck/wiki/WorkPlan)
 
