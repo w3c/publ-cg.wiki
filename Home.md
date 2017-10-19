@@ -6,7 +6,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Full Community Group Meeting
 
-- Thursday, November 16, 2017 at 1600 UTC. Agenda and Call-in information to come.
+- Thursday, November 16, 2017 at 1700 UTC. Agenda and Call-in information to come.
 
 ### Other upcoming meetings
 
