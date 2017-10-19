@@ -6,7 +6,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ### Next Full Community Group Meeting
 
-- Thursday, October 19, 2017 at 1600 UTC. Agenda and Call-in information to come.
+- Thursday, November 16, 2017 at 1600 UTC. Agenda and Call-in information to come.
 
 ### Other upcoming meetings
 
@@ -18,6 +18,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 2.  Thursday, June 1, 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-01-June-2017)
 3.  Thursday, June 29 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-29-June-2017)
 4.  Thursday, August 31, 2017 [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-31-August-2017)
+5.  Thursday, October 19, 2017 [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-19-October-2017)
 
 ### IRC
 
