@@ -1,4 +1,4 @@
-#2017-12-13
+# 2017-12-13
 [Minutes](https://www.w3.org/2017/12/13-epubcheck-minutes.html)
 # 2017-11-02
 [Minutes](https://www.w3.org/2017/11/02-epubcheck-minutes.html)
