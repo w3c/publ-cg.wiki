@@ -4,7 +4,7 @@ To edit this Wiki you need a [GitHub account](https://github.com/join?source=hea
 
 ## Next revision of EPUB 3.X
 
-See https://www.github.com/w3c/publ-epub/revision
+See https://github.com/w3c/publ-epub-revision/issues and https://docs.google.com/document/d/1r2RbLipc5VY3vUp_iuPak3oaNxI5BF9gJ5s-98qsmEY
 
 ## Meetings
 
