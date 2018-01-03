@@ -2,6 +2,10 @@
 
 To edit this Wiki you need a [GitHub account](https://github.com/join?source=header-home), and to be added as a contributor to this repository. Once you have an account, contact [Dave Cramer](mailto:dauwhe@gmail.com) or comment on our [practice issue](https://github.com/w3c/pub-cg/issues/1) and we'll add you. 
 
+## Next revision of EPUB 3.X
+
+See https://www.github.com/w3c/publ-epub/revision
+
 ## Meetings
 
 ### Next Full Community Group Meeting
