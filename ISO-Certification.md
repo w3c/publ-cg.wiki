@@ -26,3 +26,4 @@ ISO/IEC AWI TS 23078 Specification of DRM technology for e-book content in EPUB 
  - [Procedure for ISO Certification](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0003.html)
  - [Concerns about ISO Certification](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0004.html)
  - [Proposal for ISO Certification of EPUB Accessibility](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0005.html)
+ - [Notes of Accessibility TF call for ISO standardization of EPUB accessibility, held on Oct 8, 2018](https://lists.w3.org/Archives/Public/public-publishingbg/2018Oct/0018.html)
