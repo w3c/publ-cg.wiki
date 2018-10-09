@@ -6,7 +6,7 @@ ISO is the [International Organization for Standards](https://www.iso.org/home.h
 
 JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB and OpenOffice XML. Hence we speak of ISO/IEC JTC 1/SC 34.
 
-The subcommittee has four working groups. One of these working groups is (you'll have guessed by now) a joint working group with other ISO and/or IEC committees. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
+The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with other ISO and/or IEC committees, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
 
 ## Types of ISO Documents
 
