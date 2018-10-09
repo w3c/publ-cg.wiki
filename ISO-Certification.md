@@ -13,7 +13,8 @@ New work item proposed for EPUB Accessiblility 1.0 to eventually become an Inter
 
 ### Archiving
 
-ISO/IEC PDTS 22424-1 Information technology -- Digital publishing -- EPUB3 Preservation -- Part 1: Principles
+[ISO/IEC PDTS 22424-1 Information technology -- Digital publishing -- EPUB3 Preservation -- Part 1: Principles](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/att-0479/ISO-IECJTC1-SC34-JWG7_N0092_Text_of_ISOIEC_PDTS2_22424-1_Preserving_Content_in_EPUB_Format_-_Part_1_Principles.pdf)
+
 ISO/IEC PDTS 22424-2 Information technology -- Digital publishing -- EPUB3 Preservation -- Part 2: Metadata requirements
 
 ### EPUB DRM
