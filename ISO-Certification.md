@@ -16,8 +16,6 @@ The subcommittee has four working groups. One of these working groups is (of cou
 > An International Standard provides rules, guidelines or characteristics for activities or for their results, aimed at achieving the optimum degree of order in a given context. It can take many forms. Apart from product standards, other examples include : test methods, codes of practice, guideline standards and management systems standards.
 
 
-
-
 - TS = Technical Specification. 
 - DTS = Draft Technical Specification. 
 - PDTS = Preliminary Draft Technical Specification. 
@@ -27,6 +25,10 @@ The subcommittee has four working groups. One of these working groups is (of cou
  - AWI = Approved new Work Item
 
  - PAS = Publicly Available Specification. In some circumstances, if a recognized standards body has already created a PAS, it may be “fast-tracked” and quickly become a Draft International Standard (DIS). For example, Korea had approved a national ebook standard based on EPUB 3.0, which was fast-tracked to become a Technical Standard (ISO/IEC TS 30135-1/7). 
+
+**Note:** EPUB cannot be fast-tracked because EPUB 3.0 and EPUB 3.0.1 came from IDPF, and EPUB 3.2 is not a REC-track product of W3C. 
+
+
 
 
 
