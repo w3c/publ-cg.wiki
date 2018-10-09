@@ -26,7 +26,7 @@ The subcommittee has four working groups. One of these working groups is (of cou
 
  - AWI = Approved new Work Item
 
- - PAS = Publicly Available Specification. In some circumstances, if a recognized standards body has already created PAS, it may be “fast-tracked” and quickly become a Draft International Standard (DIS). 
+ - PAS = Publicly Available Specification. In some circumstances, if a recognized standards body has already created a PAS, it may be “fast-tracked” and quickly become a Draft International Standard (DIS). For example, Korea had approved a national ebook standard based on EPUB 3.0, which was fast-tracked to become a Technical Standard (ISO/IEC TS 30135-1/7). 
 
 
 
