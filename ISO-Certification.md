@@ -20,10 +20,14 @@ New work item proposed for EPUB Accessiblility 1.0 to eventually become an Inter
 ### EPUB DRM
 
 ISO/IEC AWI TS 23078 Specification of DRM technology for e-book content in EPUB format 
+ 
+- [summary of voting](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/att-0565/ISO-IECJTC1-SC34_N2541_Summary_of_Voting_on_NP_TS_230782_Specification_of_DRM_technology_for_e-book_content_in_EPUB_fo.pdf)
 
 ## Emails about ISO Certification 
 
  - [Procedure for ISO Certification](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0003.html)
  - [Concerns about ISO Certification](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0004.html)
  - [Proposal for ISO Certification of EPUB Accessibility](https://lists.w3.org/Archives/Public/public-publishingbg/2017May/0005.html)
+ - [ISO/IEC standardization of EPUB 3.0.1 and EPUB A11Y 1.0](https://lists.w3.org/Archives/Public/public-publishingbg/2018Aug/0034.html)
+ - [SC34/JWG7 and SC34 documents relevant to the PBG](https://lists.w3.org/Archives/Public/public-publishingbg/2018Sep/0007.html)
  - [Notes of Accessibility TF call for ISO standardization of EPUB accessibility, held on Oct 8, 2018](https://lists.w3.org/Archives/Public/public-publishingbg/2018Oct/0018.html)
