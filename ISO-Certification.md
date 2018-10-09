@@ -11,13 +11,15 @@ The subcommittee has four working groups. One of these working groups is (you'll
 ## Types of ISO Documents
 
 - IS = International Standard
+- DIS = Draft International Standard
 
 > An International Standard provides rules, guidelines or characteristics for activities or for their results, aimed at achieving the optimum degree of order in a given context. It can take many forms. Apart from product standards, other examples include : test methods, codes of practice, guideline standards and management systems standards.
 
 
-- DIS = Draft International Standard
+
 
 - TS = Technical Specification. 
+- DTS = Draft Technical Specification. 
 
 > A Technical Specification addresses work still under technical development, or where it is believed that there will be a future, but not immediate, possibility of agreement on an International Standard. A Technical Specification is published for immediate use, but it also provides a means to obtain feedback. The aim is that it will eventually be transformed and republished as an International Standard.
 
