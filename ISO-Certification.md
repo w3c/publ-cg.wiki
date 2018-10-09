@@ -6,7 +6,7 @@
 Korea will submit (when?) EPUB 3.0.1 as Draft International Standard (DIS) via fast track
 
 ### EPUB 3.0
-SO/IEC TS 30135-1/7 is a technical standard (TS)
+ISO/IEC TS 30135-1/7 is a technical standard (TS)
 
 ### EPUB Accessiblility
 New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01.
