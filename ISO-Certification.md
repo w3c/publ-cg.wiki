@@ -20,6 +20,7 @@ The subcommittee has four working groups. One of these working groups is (you'll
 
 - TS = Technical Specification. 
 - DTS = Draft Technical Specification. 
+- PDTS = Preliminary Draft Technical Specification. 
 
 > A Technical Specification addresses work still under technical development, or where it is believed that there will be a future, but not immediate, possibility of agreement on an International Standard. A Technical Specification is published for immediate use, but it also provides a means to obtain feedback. The aim is that it will eventually be transformed and republished as an International Standard.
 
