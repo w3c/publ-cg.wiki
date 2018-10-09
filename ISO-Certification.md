@@ -8,6 +8,18 @@ JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and 
 
 The subcommittee has four working groups. One of these working groups is (you'll have guessed by now) a joint working group with other ISO and/or IEC committees. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
 
+## Types of ISO Documents
+
+IS = International Standard
+
+> An International Standard provides rules, guidelines or characteristics for activities or for their results, aimed at achieving the optimum degree of order in a given context. It can take many forms. Apart from product standards, other examples include : test methods, codes of practice, guideline standards and management systems standards.
+DIS = Draft International Standard
+TS = Technical Specification. 
+
+> A Technical Specification addresses work still under technical development, or where it is believed that there will be a future, but not immediate, possibility of agreement on an International Standard. A Technical Specification is published for immediate use, but it also provides a means to obtain feedback. The aim is that it will eventually be transformed and republished as an International Standard.
+ = Technical Report
+
+
 ## Current status
 
 ### EPUB 3.0.1
