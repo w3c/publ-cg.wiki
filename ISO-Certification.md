@@ -52,7 +52,7 @@ New work item proposed for EPUB Accessiblility 1.0 to eventually become an Inter
 
 ### EPUB DRM
 
-ISO/IEC AWI TS 23078 Specification of DRM technology for e-book content in EPUB format 
+ISO/IEC AWI TS 23078 Specification of DRM technology for e-book content in EPUB format. Apparently this is an effort by Korea to standardize [Readium’s LCP spec](https://github.com/readium/readium-lcp-specs/blob/master/releases/readium-lcp/v1.md) in ISO. 
 
  - [Requirements and use case scenarios for EPUB DRM](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/att-0483/ISO-IECJTC1-SC34-JWG7_N0094_Requirements_and_use_case_scenarios_for_EPUB_DRM_standard_in_the_digital_library.pdf)
  
