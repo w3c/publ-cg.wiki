@@ -1,6 +1,6 @@
-# ISO Certification
+# ISO Standardization
 
-## About ISO and all those confusing acronyms. 
+## About ISO, IEC, JTC 1, and SC 34
 
 ISO is the [International Organization for Standards](https://www.iso.org/home.html). It collaborated with the [International Electrotechnical Commission](http://www.iec.ch) (IEC) to form a joint technical committee (JTC) to develop standards around information technology. That committee is [ISO/IEC JTC 1](https://www.iso.org/committee/45020.html).
 
@@ -29,11 +29,7 @@ The subcommittee has four working groups. One of these working groups is (of cou
 **Note:** EPUB cannot be fast-tracked because EPUB 3.0 and EPUB 3.0.1 came from IDPF, and EPUB 3.2 is not a REC-track product of W3C. 
 
 
-
-
-
-
-## Current status
+## Current status of EPUB-related standards in ISO
 
 ### EPUB 3.0.1
 Korea will submit (when?) EPUB 3.0.1 as Draft International Standard (DIS) via fast track
@@ -44,7 +40,7 @@ ISO/IEC TS 30135-1/7 is a technical standard (TS)
 ### EPUB Accessiblility
 New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01.
 
-### Archiving
+### EPUB 3 Preservation/Archiving
 
 [ISO/IEC PDTS 22424-1 Information technology -- Digital publishing -- EPUB3 Preservation -- Part 1: Principles](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/att-0479/ISO-IECJTC1-SC34-JWG7_N0092_Text_of_ISOIEC_PDTS2_22424-1_Preserving_Content_in_EPUB_Format_-_Part_1_Principles.pdf)
 
