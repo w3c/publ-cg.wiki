@@ -4,9 +4,13 @@
 
 ISO is the [International Organization for Standards](https://www.iso.org/home.html). It collaborated with the [International Electrotechnical Commission](http://www.iec.ch) (IEC) to form a joint technical committee (JTC) to develop standards around information technology. That committee is [ISO/IEC JTC 1](https://www.iso.org/committee/45020.html).
 
-JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB and OpenOffice XML. Hence we speak of ISO/IEC JTC 1/SC 34.
+JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB, Office Open XML, and OpenDocument Format. Hence we speak of ISO/IEC JTC 1/SC 34.
 
-The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with other ISO and/or IEC committees, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
+The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with ISO/TC 46/SC 4 and IEC/TC 100/TA 10 WG, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
+
+## Directives
+
+The ISO/IEC Directives define the basic procedures to be followed in the development of International Standards and other publications.  See [JTC1 supplement](http://isotc.iso.org/livelink/livelink?func=ll&objId=9482942&objAction=browse&viewType=1) and [ISO/IEC Directives Part 2](http://isotc.iso.org/livelink/livelink?func=ll&objId=4230456&objAction=browse&sort=subtype).
 
 ## Types of ISO Documents
 
@@ -16,26 +20,25 @@ The subcommittee has four working groups. One of these working groups is (of cou
 > An International Standard provides rules, guidelines or characteristics for activities or for their results, aimed at achieving the optimum degree of order in a given context. It can take many forms. Apart from product standards, other examples include : test methods, codes of practice, guideline standards and management systems standards.
 
 
-- TS = Technical Specification. 
-- DTS = Draft Technical Specification. 
+- TS = Technical Specification.  
 - PDTS = Preliminary Draft Technical Specification. 
 
 > A Technical Specification addresses work still under technical development, or where it is believed that there will be a future, but not immediate, possibility of agreement on an International Standard. A Technical Specification is published for immediate use, but it also provides a means to obtain feedback. The aim is that it will eventually be transformed and republished as an International Standard.
 
- - AWI = Approved new Work Item
+ - FT = Fast-Track  JTC1 member bodies have the right to submit standards (typically their national standards) via the fast-track procedure.  Such submissions become Draft International Standards.  For example, Korea had approved a national ebook standard based on EPUB 3.0, which was fast-tracked to become a Technical Standard (ISO/IEC TS 30135-1/7). 
 
- - PAS = Publicly Available Specification. In some circumstances, if a recognized standards body has already created a PAS, it may be “fast-tracked” and quickly become a Draft International Standard (DIS). For example, Korea had approved a national ebook standard based on EPUB 3.0, which was fast-tracked to become a Technical Standard (ISO/IEC TS 30135-1/7). 
-
-**Note:** EPUB cannot be fast-tracked because EPUB 3.0 and EPUB 3.0.1 came from IDPF, and EPUB 3.2 is not a REC-track product of W3C. 
+ - PAS = Publicly Available Specification. W3C is already approved as a PAS submitter, and thus has the right to submit W3C recommendations to JTC1 as Draft International Standard (DIS).
+ 
+**Note:** EPUB 3.0, 3.0.1, or 3.2 cannot be PAS-submitted since they are not W3C recommendations. 
 
 
 ## Current status of EPUB-related standards in ISO
 
 ### EPUB 3.0.1
-Korea will submit (when?) EPUB 3.0.1 as Draft International Standard (DIS) via fast track
+Korea submitted EPUB 3.0.1 as Draft International Standard (DIS) via fast track.
 
 ### EPUB 3.0
-ISO/IEC TS 30135-1/7 is a technical standard (TS)
+ISO/IEC TS 30135-1/7 is a technical specification (TS)
 
 ### EPUB Accessiblility
 New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01.
