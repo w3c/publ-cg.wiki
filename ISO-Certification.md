@@ -43,7 +43,7 @@ Korea submitted EPUB 3.0.1 as Draft International Standard (DIS) via fast track.
 ISO/IEC TS 30135-1/7 is a technical specification (TS)
 
 ### EPUB Accessiblility
-New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01. The proposal document is [ISO/IEC JTC 1/SC 34 N 2535](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/0537.html). 
+New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01. The proposal document, [ISO/IEC JTC 1/SC 34 N 2535](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/0537.html), can be found attached to the email at the link. 
 
 We find the following statement in the proposal interesting:
 
