@@ -4,9 +4,11 @@
 
 ISO is the [International Organization for Standards](https://www.iso.org/home.html). It collaborated with the [International Electrotechnical Commission](http://www.iec.ch) (IEC) to form a joint technical committee (JTC) to develop standards around information technology. That committee is [ISO/IEC JTC 1](https://www.iso.org/committee/45020.html).
 
-JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB, Office Open XML, and OpenDocument Format. Hence we speak of ISO/IEC JTC 1/SC 34.
+JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB, Office Open XML, and OpenDocument Format. Hence we speak of ISO/IEC JTC 1/SC 34. Francis Cave is the chair of the subcommittee. 
 
 The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with ISO/TC 46/SC 4 and IEC/TC 100/TA 10 WG, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
+
+In ISO, working groups have conveners rather than chairs. The conveners of ISO/IEC JTC 1/SC 34/JWG 7 are Mr. Yong-Sang Cho and Professor Sam Gyun Oh. 
 
 ## Directives
 
