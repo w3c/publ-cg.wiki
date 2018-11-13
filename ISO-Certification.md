@@ -6,7 +6,7 @@ ISO is the [International Organization for Standards](https://www.iso.org/home.h
 
 JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB, Office Open XML, and OpenDocument Format. Hence we speak of ISO/IEC JTC 1/SC 34. Francis Cave is the chair of the subcommittee. 
 
-For Americans, there is a Technical Advisory Group (TAG) that represents U.S. interests to SC 34. Todd Carpenter of NISO is the chair of this TAG (not to be confused wit W3C TAG). George Kerscher is a member of this TAG. 
+For Americans, there is a Technical Advisory Group (TAG) that represents U.S. interests to SC 34. Todd Carpenter of NISO is the chair of this TAG (not to be confused with W3C TAG). George Kerscher is a member of this TAG. 
 
 The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with ISO/TC 46/SC 4 and IEC/TC 100/TA 10 WG, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
 
