@@ -6,9 +6,14 @@ ISO is the [International Organization for Standards](https://www.iso.org/home.h
 
 JCT 1 has many subcommittees (SC). SC 34 is devoted to document description and processing languages, and thus has jurisdiction over things like EPUB, Office Open XML, and OpenDocument Format. Hence we speak of ISO/IEC JTC 1/SC 34. Francis Cave is the chair of the subcommittee. 
 
+For Americans, there is a Technical Advisory Group (TAG) that represents U.S. interests to SC 34. Todd Carpenter of NISO is the chair of this TAG (not to be confused wit W3C TAG). George Kerscher is a member of this TAG. 
+
 The subcommittee has four working groups. One of these working groups is (of course) a joint working group (JWG) with ISO/TC 46/SC 4 and IEC/TC 100/TA 10 WG, devoted to EPUB. So now we have ISO/IEC JTC 1/SC 34/JWG 7. 
 
 In ISO, working groups have conveners rather than chairs. The conveners of ISO/IEC JTC 1/SC 34/JWG 7 are Mr. Yong-Sang Cho and Professor Sam Gyun Oh. 
+
+
+
 
 ## Directives
 
@@ -40,7 +45,7 @@ The ISO/IEC Directives define the basic procedures to be followed in the develop
 Korea submitted EPUB 3.0.1 as Draft International Standard (DIS) via fast track.
 
 ### EPUB 3.0
-ISO/IEC TS 30135-1/7 is a technical specification (TS)
+ISO/IEC TS 30135-1/7 is a Technical Specification (TS). Note that International Standards cannot normatively reference a Technical Specification. This is one reason that EPUB 3.0.1 is being submitted as an IS, so that EPUB A11Y can normatively reference it. 
 
 ### EPUB Accessiblility
 New work item proposed for EPUB Accessiblility 1.0 to eventually become an International Standard. Ballot is open from 2018-10-01 to 2018-12-01. The proposal document is [ISO/IEC JTC 1/SC 34 N 2535](https://lists.w3.org/Archives/Member/w3c-archive/2018Aug/att-0537/ISO-IECJTC1-SC34_N2535_Japanese_National_Body_Contribution_Proposed_NP_on_EPUB_Accessibility_Conformance_and_Discovery.pdf). 
