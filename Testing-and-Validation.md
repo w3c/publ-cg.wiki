@@ -28,6 +28,7 @@ For an incomplete list of TaskForce members please see the [[wiki homepage|Home#
 
 5. How do we communicate about testing?
     * use public mailing list with [testing] prefix on subject line
+    * use testing label in GitHub
 
 
 ## Validation
