@@ -7,11 +7,10 @@ For an incomplete list of TaskForce members please see the [[wiki homepage|Home#
 ### First steps
 
 1. Discovering what tests we already have.
-
-  * WPT tests
-  * epubtest.org test suite
-  * EPUBCheck test files
-  * tests made available by Kobo
+    * WPT tests
+    * epubtest.org test suite
+    * EPUBCheck test files
+    * tests made available by Kobo
 
 ## Validation
 
