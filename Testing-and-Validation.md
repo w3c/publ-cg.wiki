@@ -12,6 +12,24 @@ For an incomplete list of TaskForce members please see the [[wiki homepage|Home#
     * EPUBCheck test files
     * tests made available by Kobo
 
+2. Testing priorities
+    * Makoto's concerns? Things at risk in EPUB 3.2?
+    * bugs
+    * best practices
+    * CSS/html
+
+3. How do we organize tests?
+    * naming
+    * identifying what is being tested, with links to relevant section of spec
+
+4. How do we record the results of tests?
+    * lightweight, flexible so we can change our minds as we learn
+    * CSV for now? 
+
+5. How do we communicate about testing?
+    * use public mailing list with [testing] prefix on subject line
+
+
 ## Validation
 
 *t.b.d.*
