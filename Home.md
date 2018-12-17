@@ -10,7 +10,7 @@ See https://github.com/w3c/publ-epub-revision/issues and https://docs.google.com
 
 ### Next Full Community Group Meeting
 
-- Thursday, December 13, 2018 at 17UTC.
+- Thursday, January 10, 2019 at 17UTC.
 
 We will not meet on December 20 or December 27. 
 
@@ -26,6 +26,10 @@ We will not meet on December 20 or December 27.
 4.  Thursday, August 31, 2017 [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-31-August-2017)
 5.  Thursday, October 19, 2017 [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-19-October-2017)
 6.  Thursday, November 30, 2017 [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-30-November-2017)
+
+
+
+??. Thursday, December 13, 2018 at 17UTC.
 
 ### IRC
 
