@@ -12,7 +12,7 @@ See https://github.com/w3c/publ-epub-revision/issues and https://docs.google.com
 
 - Thursday, January 10, 2019 at 17UTC.
 
-We will not meet on December 20 or December 27. 
+We will not meet on December 20, December 27, or January 3.
 
 ### Other upcoming meetings
 
