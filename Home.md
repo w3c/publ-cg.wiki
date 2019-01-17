@@ -31,6 +31,8 @@ We will not meet on December 20, December 27, or January 3.
 
 ??. Thursday, December 13, 2018 at 17UTC.
 
+XX.  Thursday, January 17, 2019 [minutes](https://www.w3.org/2019/01/17-epub3cg-minutes.html)
+
 ### IRC
 
 We use IRC during meetings to take minutes and manage the queue of people wishing to speak. 
