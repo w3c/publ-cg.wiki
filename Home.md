@@ -20,6 +20,8 @@ We will not meet on December 20, December 27, or January 3.
 
 ### Previous Meetings
 
+
+
 1.  Thursday, May 4, 2017. [minutes](https://www.w3.org/2017/05/04-epub3cg-minutes.html)
 2.  Thursday, June 1, 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-01-June-2017)
 3.  Thursday, June 29 2017. [minutes](https://github.com/w3c/publ-cg/wiki/Minutes-29-June-2017)
@@ -32,6 +34,9 @@ We will not meet on December 20, December 27, or January 3.
 ??. Thursday, December 13, 2018 at 17UTC.
 
 XX.  Thursday, January 17, 2019 [minutes](https://www.w3.org/2019/01/17-epub3cg-minutes.html)
+
+
+XXI. Thursday, July 11, 2019 [minutes](https://www.w3.org/2019/07/11-epub3cg-minutes.html)
 
 ### IRC
 
