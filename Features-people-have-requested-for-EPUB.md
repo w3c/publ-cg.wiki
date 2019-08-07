@@ -78,3 +78,9 @@ Bug fixes
 
 ### Others
 
+- [pop-ups](https://github.com/w3c/publ-cg/issues/80)
+
+- [version control](https://github.com/w3c/publ-cg/issues/77)
+
+- [local storage](https://github.com/w3c/publ-cg/issues/76)
+
