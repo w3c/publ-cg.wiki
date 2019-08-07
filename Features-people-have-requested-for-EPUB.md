@@ -73,3 +73,8 @@ Bug fixes
 - [Add Opus codec as core media type](https://github.com/w3c/publ-epub-revision/issues/645)
 
 - [Complex page layouts](https://github.com/w3c/publ-epub-revision/issues/588) Something inbetween reflowable and FXL? See also [Non-pixel values for viewport in fixed layout ](https://github.com/w3c/publ-epub-revision/issues/738)
+
+- [Add media:paused-class](https://github.com/w3c/publ-epub-revision/issues/428)
+
+### Others
+
