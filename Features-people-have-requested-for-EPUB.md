@@ -63,3 +63,13 @@ Bug fixes
 - [Add mathml as core media type](https://github.com/w3c/publ-epub-revision/issues/846)
 
 - [add media type params](https://github.com/w3c/publ-epub-revision/issues/1026)
+
+- [ Allow multiple instances of dcterms:modified](https://github.com/w3c/publ-epub-revision/issues/841)
+
+- [Non-pixel values for viewport in fixed layout ](https://github.com/w3c/publ-epub-revision/issues/738)
+
+- [Issues with epubReadingSystem object](https://github.com/w3c/publ-epub-revision/issues/716)
+
+- [Add Opus codec as core media type](https://github.com/w3c/publ-epub-revision/issues/645)
+
+- [Complex page layouts](https://github.com/w3c/publ-epub-revision/issues/588) Something inbetween reflowable and FXL? See also [Non-pixel values for viewport in fixed layout ](https://github.com/w3c/publ-epub-revision/issues/738)
