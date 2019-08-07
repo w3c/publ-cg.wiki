@@ -57,3 +57,9 @@ Bug fixes
  - [Explicitly handle origin in further revisions?](https://github.com/w3c/publ-epub-revision/issues/1156)  
 
  - [iframes and external content](https://github.com/w3c/publ-epub-revision/issues/1061). Should we allow links to youtube in iframes 
+
+- [Should reading systems honor inline formatting in `nav` doc?](https://github.com/w3c/publ-epub-revision/issues/1191)
+
+- [Add mathml as core media type](https://github.com/w3c/publ-epub-revision/issues/846)
+
+- [add media type params](https://github.com/w3c/publ-epub-revision/issues/1026)
