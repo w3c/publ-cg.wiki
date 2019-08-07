@@ -51,3 +51,9 @@ Synchronization with Other Specifications
  - ISO/IEC EPUB
 
 Bug fixes
+
+### Issues labeled "Deferred" in publ-epub-revision repo
+
+ - [Explicitly handle origin in further revisions?](https://github.com/w3c/publ-epub-revision/issues/1156)  
+
+ - [iframes and external content](https://github.com/w3c/publ-epub-revision/issues/1061). Should we allow links to youtube in iframes 
