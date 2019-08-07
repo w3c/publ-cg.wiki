@@ -3,7 +3,7 @@ Media
  - Consider adding a 3D format as Core Media Type
  - Consider adding a speech-optimized audio format as Core Media Type
  - Consider adding the new image format BPG
- - Consider adding support for a new WOFF2 webfont format
+ - [done] Consider adding support for a new WOFF2 webfont format
 
 Scripting
  - Consider adding formalized mechanism for scripts requesting to make remote calls
@@ -34,9 +34,9 @@ Package File
  - Consider allowing nesting of meta tags
 
 Deprecation of existing features
- - Consider deprecating epub:switch
- - Consider deprecating epub:trigger
- - Consider deprecating bindings
+ - [done] Consider deprecating epub:switch
+ - [done] Consider deprecating epub:trigger
+ - [done] Consider deprecating bindings
 
 Modular specs for incorporation
  - Consider incorporating Region-based Navigation
@@ -46,8 +46,8 @@ Modular specs for incorporation
  - Consider incorporating Open Annotations in EPUB
 
 Synchronization with Other Specifications
- - CSS Modules
- - HTML5
+ - [done] CSS Modules
+ - [done] HTML5
  - ISO/IEC EPUB
 
 Bug fixes
