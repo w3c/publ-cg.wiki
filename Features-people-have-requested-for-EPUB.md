@@ -118,3 +118,9 @@ Bug fixes
 
 - [local storage](https://github.com/w3c/publ-cg/issues/76)
 
+### CG Call
+
+- Navigation, and UI for large, complex nav docs
+
+- Fixed Layout improvements
+
