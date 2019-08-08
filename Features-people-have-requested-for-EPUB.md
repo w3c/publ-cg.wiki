@@ -124,3 +124,5 @@ Bug fixes
 
 - Fixed Layout improvements
 
+- STEM issues, MathML and SVG support, resizing of SVG... support for the HTML5 `details` element...
+
