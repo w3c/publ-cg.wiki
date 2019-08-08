@@ -44,6 +44,8 @@ Modular specs for incorporation
  - Consider incorporating EPUB Previews
  - Consider incorporating EPUB Scriptable Components
  - Consider incorporating Open Annotations in EPUB
+ - Consider incorporating EPUB Dictionaries and Glossaries semantics for internal Content Docs and external, stand-alone 
+   publications
 
 Synchronization with Other Specifications
  - [done] CSS Modules
