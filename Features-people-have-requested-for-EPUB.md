@@ -126,3 +126,13 @@ Bug fixes
 
 - STEM issues, MathML and SVG support, resizing of SVG... support for the HTML5 `details` element...
 
+### CG Emails
+
+- annotations
+
+- semantic enrichment
+
+- non-linear content
+
+- rendering (running heads, paged media, etc)
+
