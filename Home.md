@@ -33,6 +33,8 @@ XX.  Thursday, January 17, 2019 [minutes](https://www.w3.org/2019/01/17-epub3cg-
 
 XXI. Thursday, July 11, 2019 [minutes](https://www.w3.org/2019/07/11-epub3cg-minutes.html)
 
+??. Thursday, January 16, 2020 [minutes](https://www.w3.org/2020/01/16-epub3cg-minutes.html)
+
 ### IRC
 
 We use IRC during meetings to take minutes and manage the queue of people wishing to speak. 
