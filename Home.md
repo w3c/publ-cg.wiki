@@ -37,6 +37,8 @@ XXI. Thursday, July 11, 2019 [minutes](https://www.w3.org/2019/07/11-epub3cg-min
 
 ??. Thursday, January 23, 2020 [minutes](https://www.w3.org/2020/01/23-epub3cg-minutes.html)
 
+??. Thursday, January 30, 2020 [minutes](https://www.w3.org/2020/01/30-epub3cg-minutes.html)
+
 
 ### IRC
 
