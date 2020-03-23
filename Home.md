@@ -69,6 +69,7 @@ To file issues on the EPUB 3.1 specification use https://github.com/w3c/publ-epu
 - Matt Garrish
 - Avneesh Singh  (Lead)
 - George Kerscher
+- Charles LaPierre
 - Bill Kasdorf
 - Romain Deltour
 - Noelia Ruiz Martínez
